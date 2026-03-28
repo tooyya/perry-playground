@@ -1,0 +1,13 @@
+{
+  "name": "perry-playground",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@perryts/perry": "^0.5.112",
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^6"
+  }
+}
